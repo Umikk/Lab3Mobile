@@ -1,3 +1,22 @@
 <resources>
-    <string name="app_name">Laba3</string>
+    <string name="app_title">30 Days of Self-Development</string>
+
+    <string name="app_name">30 Days of Self-Development</string>
+
+    <string name="day_format">Day %1$d</string>
+
+    <string name="reading_short">Read 10 pages today</string>
+    <string name="reading_full">Spend at least 20 minutes reading a book that improves your knowledge or mindset.</string>
+
+    <string name="fitness_short">Exercise for 20 minutes</string>
+    <string name="fitness_full">Do a workout session, go for a run, or perform bodyweight exercises.</string>
+
+    <string name="meditation_short">Practice mindfulness</string>
+    <string name="meditation_full">Take 10–15 minutes to meditate and focus on your breathing.</string>
+
+    <string name="time_short">Plan your day</string>
+    <string name="time_full">Create a clear plan with 3–5 main tasks and follow it strictly.</string>
+
+    <string name="idea_short">Learn something new</string>
+    <string name="idea_full">Watch an educational video or read an article on a new topic.</string>
 </resources>

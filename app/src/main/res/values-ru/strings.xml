@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_title">30 дней саморазвития</string>
+
+    <string name="app_name">30 дней саморазвития</string>
+
+    <string name="day_format">День %1$d</string>
+
+    <string name="reading_short">Прочитайте 10 страниц</string>
+    <string name="reading_full">Уделите минимум 20 минут чтению книги для развития.</string>
+
+    <string name="fitness_short">Занятие спортом 20 минут</string>
+    <string name="fitness_full">Сделайте тренировку, пробежку или упражнения с собственным весом.</string>
+
+    <string name="meditation_short">Практика осознанности</string>
+    <string name="meditation_full">Посвятите 10–15 минут медитации и дыхательным практикам.</string>
+
+    <string name="time_short">Планирование дня</string>
+    <string name="time_full">Составьте список из 3–5 главных задач и выполните их.</string>
+
+    <string name="idea_short">Изучите что-то новое</string>
+    <string name="idea_full">Посмотрите обучающее видео или прочитайте полезную статью.</string>
+
+</resources>
